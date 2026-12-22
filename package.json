@@ -128,7 +128,7 @@
     "zustand": "^5.0.8"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.0",
+    "@capacitor/cli": "^8.7.1",
     "@types/bcryptjs": "^2.4.6",
     "@types/eslint": "^8.56.10",
     "@types/multer": "^2.0.0",
